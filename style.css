@@ -1,0 +1,302 @@
+ @import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+ * {
+     font-family: "Poppins", sans-serif;
+     padding: 0;
+     margin: 0;
+ }
+
+ body {
+     background-color: black;
+ }
+
+ .main .box {
+     background-color: black;
+     opacity: 0.44;
+     top: 0;
+     width: 100vw;
+     height: 70vh;
+     position: absolute;
+ }
+
+ .main {
+     position: relative;
+     background-image: url(assets/images/bg.jpg);
+     width: 100vw;
+     height: 70vh;
+
+     /* margin: 0; */
+
+ }
+
+ .main nav {
+     display: flex;
+     justify-content: space-between;
+     margin: auto;
+     align-items: center;
+     max-width: 80vw;
+     height: 80px;
+     /* position: relative; */
+     z-index: 10;
+     /* background-color: rgb(216, 216, 4); } */
+ }
+ nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+ .main nav .logo img {
+     width: 90px;
+ }
+
+ .lang-but {
+     background-color: transparent;
+     color: antiquewhite;
+     border: 1px solid antiquewhite;
+     border-radius: 2px;
+     padding: 5px 10px;
+     margin: 10px;
+     position: relative;
+ }
+
+ .sign-but {
+     background-color: red;
+     color: antiquewhite;
+     border: none;
+     box-shadow: none;
+     /* border: 1px solid antiquewhite; */
+     border-radius: 2px;
+     margin: 10px;
+     padding: 5px 10px;
+     position: relative;
+ }
+
+ .hero {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     /* font-size: 25px; */
+     color: white;
+     position: relative;
+     height: calc(100% - 80px);
+     gap: 15px;
+     font-family: "Martel Sans", sans-serif;
+     padding: 0 23px;
+     text-align: center;
+     /* font-weight: 900; */
+     /* font-style: normal; */
+ }
+
+ .hero> :first-child {
+     font-weight: 900;
+     font-style: normal;
+     font-size: 35px;
+ }
+
+ .hero> :nth-child(2) {
+     font-size: 25px;
+ }
+
+ .hero> :nth-child(3) {
+     font-size: 15px;
+ }
+
+ .hero input, .altersign input {
+     background-color: rgba(23, 23, 23, 0.7);
+     /* opacity: 100px; */
+     border: 1px solid rgba(251, 243, 243, 0.1);
+     border-radius: 2px;
+     /* margin: 10px; */
+     padding: 7px 101px 8px 14px;
+     /* font-weight: bold; */
+     /* position: relative; */
+     color: azure;
+ }
+
+ .email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+ }
+
+
+ .separation {
+     height: 7px;
+     background-color: rgb(48, 48, 48);
+ }
+
+ .start {
+     background-color: red;
+     color: white;
+     box-shadow: none;
+     border: none;
+     border-radius: 2px;
+     margin: 10px;
+     font-size: 20px;
+     padding: 3px 24px;
+     font-weight: 400;
+     /* position: relative; */
+     /* gap: 5px; */
+ }
+
+ .first {
+     display: flex;
+     color: azure;
+     justify-content: center;
+     align-items: center;
+     max-width: 70vw;
+     margin: auto;
+     /* flex-wrap: wrap; */
+     /* position: absolute; */
+ }
+
+ .tv {
+     /* display: flex; */
+     /* justify-content: center; */
+     position: relative;
+     /* top: 5px;
+    left: 102px; */
+     /* top: 20; */
+ }
+
+ .tv img {
+     position: relative;
+     width: 555px;
+     z-index: 4;
+     /* right: 0; */
+     /* top: 0; */
+ }
+
+ .tv video {
+     position: absolute;
+     width: 454px;
+     right: 45px;
+     top: 100px;
+ }
+
+ section.first>div {
+     display: flex;
+     flex-direction: column;
+     padding: 34px 0;
+ }
+
+ section.first>div :first-child {
+     font-size: 48px;
+     font-weight: bolder;
+ }
+
+ section.first>div :nth-child(2) {
+     font-size: 24px;
+     font-weight: bold;
+ }
+ .faq{
+    color: white;
+    text-align: center;
+    /* font-size: larger; */
+ }
+ .faq > h2{
+    font-size: larger;
+    padding: 20px;
+ }
+ .faqbox{
+    /* list-style: none; */
+    background-color: rgb(27, 27, 27);
+    height: 8vh;
+    display: flex;
+    max-width: 60vw;
+    margin: 10px auto;
+     padding: 10px;
+     
+     align-items: center;
+    justify-content: space-between;
+    /* left: ; */
+ }
+ .faqbox:hover{
+    background-color: blanchedalmond;
+    color: black;
+ }
+
+ .altersign{
+    display: flex;
+    margin: 10px auto;
+    max-width: 60vw;
+    /* left: 60px; */
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: smaller;
+ }
+
+footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+   
+ }
+.externallinks{
+    display: flex;
+    color: white;
+    flex-direction: column;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
+@media screen and (max-width: 600px){
+.first{
+    flex-wrap: wrap;
+    text-align: center;
+}
+.nav{
+    width: 90vw;
+    padding: 0;
+}
+.hero> :first-child {
+     font-weight: 900;
+     font-style: normal;
+     font-size: 20px;
+ }
+
+ .hero> :nth-child(2) {
+     font-size: 15px;
+ }
+
+ .hero> :nth-child(3) {
+     font-size: 10px;
+ }
+  nav img {
+    color: red;
+    width: 50px;
+    /* position: relative; */
+    /* z-index: 10; */
+}
+.buttons{
+    display: flex;
+}
+.email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    flex-direction: column;
+ }
+input {
+    width: 175px;
+}
+.tv img{
+    width: 250px;
+}
+.tv video{
+    width: 200px;
+    top: 65px;
+    right: 20px;
+}
+}
